@@ -1,5 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-17T00:00:00Z",
-  "videos": []
+  "updatedAt": "2026-08-18T00:00:00Z",
+  "videos": [
+    {
+      "id": "a1-bonjour-001",
+      "title": "A1 · Dire bonjour et se présenter",
+      "description": "Une courte leçon français–malagasy pour apprendre à saluer et à se présenter.",
+      "level": "A1",
+      "access": "free",
+      "url": "videos/a1-bonjour-001.mp4",
+      "sizeMb": 1.9
+    }
+  ]
 }
+
